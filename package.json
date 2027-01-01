@@ -30,17 +30,17 @@
     "check": "npm run typecheck && npm run format:check && npm test"
   },
   "dependencies": {
-    "@fontsource/atkinson-hyperlegible": "^5.3.0",
-    "@fontsource/bricolage-grotesque": "^5.3.0",
-    "@fontsource/gochi-hand": "^5.3.0",
-    "@fontsource/great-vibes": "^5.3.0",
-    "fflate": "^0.8.3",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/bricolage-grotesque": "^5.3.2",
+    "@fontsource/gochi-hand": "^5.3.1",
+    "@fontsource/great-vibes": "^5.3.1",
+    "fflate": "^0.8.4",
     "jsqr": "^1.4.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
     "qrcode-generator": "^2.0.4",
-    "read-excel-file": "9.3.14",
-    "write-excel-file": "4.1.1"
+    "read-excel-file": "9.3.29",
+    "write-excel-file": "4.1.18"
   },
   "devDependencies": {
     "@napi-rs/canvas": "^1.1.0",
